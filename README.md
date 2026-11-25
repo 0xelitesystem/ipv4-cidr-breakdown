@@ -1,8 +1,8 @@
-# CIDR Subnet Calculator
+# IPv4 CIDR Breakdown
 
 Enter an IPv4 address with a CIDR prefix (for example `192.168.1.0/24`) and get the full breakdown: network address, broadcast address, netmask, wildcard mask, first and last usable host, total and usable host counts, and a binary view of the address with the network and host portions highlighted. Includes a helper to split a block into equal subnets. Single self-contained file, no external dependencies, works offline.
 
-**Live demo:** https://0xelitesystem.github.io/cidr-subnet-calculator/
+**Live demo:** https://0xelitesystem.github.io/ipv4-cidr-breakdown/
 
 ## Features
 
@@ -45,8 +45,8 @@ Part of a catalog of single-file browser tools and plain-language references, al
 ## Run locally
 
 ```
-git clone https://github.com/0xelitesystem/cidr-subnet-calculator
-cd cidr-subnet-calculator
+git clone https://github.com/0xelitesystem/ipv4-cidr-breakdown
+cd ipv4-cidr-breakdown
 ```
 
 Open `index.html` in a browser, or serve the folder with `python -m http.server 8000` and visit http://localhost:8000.
